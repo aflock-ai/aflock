@@ -1,6 +1,6 @@
 module github.com/aflock-ai/aflock
 
-go 1.26.3
+go 1.27.4
 
 require (
 	github.com/aflock-ai/rookery/attestation v0.1.0
